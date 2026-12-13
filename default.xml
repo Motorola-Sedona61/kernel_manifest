@@ -2,7 +2,7 @@
 <manifest>
   <remote name="sedona" fetch="https://github.com/Motorola-Sedona61/" />
   <default remote="sedona" revision="refs/heads/sedona-6.1" sync-j="8" sync-c="true" />
-  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="0567edf4b83a8195f80245f3bb2c4d7eb2aadc9c" upstream="refs/heads/lineage-24.0" />
+  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="f703617581f495bf82372ea978ec59e65c94126d" upstream="refs/heads/lineage-24.0" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
   <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" revision="1c745b488de0ecd4d5fa312bf68e92cec41fade0" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_dsp" path="development/dsp" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
