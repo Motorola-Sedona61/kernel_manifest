@@ -2,7 +2,7 @@
 <manifest>
   <remote name="sedona" fetch="https://github.com/Motorola-Sedona61/" />
   <default remote="sedona" revision="refs/heads/sedona-6.1" sync-j="8" sync-c="true" />
-  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="5a311cb7bc23a2fa4939ba0f2914591c0d186604" upstream="refs/heads/lineage-24.0-malmo-support" />
+  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="3e60ffb3f553f4cd27e6cc5bcb46e650cf0515bd" upstream="refs/heads/lineage-24.0-malmo-support" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
   <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" revision="1c745b488de0ecd4d5fa312bf68e92cec41fade0" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_dsp" path="development/dsp" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
@@ -27,7 +27,7 @@
   <project name="kernel_data_devicetree" path="development/mmi-w1uos/dt-data" revision="36de38fd456189d717c878db59febc9e81e1bf1a" upstream="refs/heads/sedona-6.1" />
   <project name="android_bionic" path="tools/bionic" revision="ff3bb041547924ac1a7504e4b3bd3ea18169ca2f" upstream="refs/heads/lineage-24.0" remote="lineage" />
   <project name="android_system_libufdt" path="tools/libufdt" revision="70c20864187df19f3e7d358ca8436f77d61a3f39" upstream="refs/heads/lineage-24.0" remote="lineage" />
-  <project name="kernel_build" path="build" revision="446a0010227eba1888941825ba3ca21015af34d2" upstream="refs/heads/lineage-24.0-malmo-support">
+  <project name="kernel_build" path="build" revision="da39d28fccc46816fea7f247ed1df8713fe67872" upstream="refs/heads/lineage-24.0-malmo-support">
     <linkfile src="build.sh" dest="build.sh" />
   </project>
   <remote name="motorola" fetch="https://github.com/MotorolaMobilityLLC/" />
