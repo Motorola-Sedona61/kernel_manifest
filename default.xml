@@ -2,14 +2,14 @@
 <manifest>
   <remote name="sedona" fetch="https://github.com/Motorola-Sedona61/" />
   <default remote="sedona" revision="refs/heads/sedona-6.1" sync-j="8" sync-c="true" />
-  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="f703617581f495bf82372ea978ec59e65c94126d" upstream="refs/heads/lineage-24.0" />
+  <project name="kernel_motorola_sm6375-6.1" path="development/kernel" revision="5a311cb7bc23a2fa4939ba0f2914591c0d186604" upstream="refs/heads/lineage-24.0-malmo-support" />
   <project name="kernel_motorola_sm6375-6.1-display" path="development/display" revision="7206a94604baccf72742bbc9f332dd30eb5dd7b5" upstream="refs/heads/wip" />
   <project name="kernel_motorola_sm6375-6.1-graphics" path="development/graphics" revision="1c745b488de0ecd4d5fa312bf68e92cec41fade0" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_dsp" path="development/dsp" revision="b9d08da935715ae287b05fe87e6a721bdb96f3c8" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_securemsm" path="development/securemsm" revision="c3e3a02549f3b9f82b17c87eb5e6b9e2e05a3fd9" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_camera" path="development/mmi-w1uos/camera" revision="374751314b4a466410164b2ba10ca984e56dd8b2" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_mmrm" path="development/mmi-w1uos/mmrm" revision="d67f72f2221e6bcf87f8f1a7ff904d33e70621ee" upstream="refs/heads/sedona-6.1" />
-  <project name="kernel_video" path="development/mmi-w1uos/video" revision="40d3936c4db18991f73915b858560c86c35a8bb1" upstream="refs/heads/sedona-6.1" />
+  <project name="kernel_video" path="development/mmi-w1uos/video" revision="2961d20d22c4013512382791981c4704132e50bc" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_bt" path="development/mmi-w1uos/bt" revision="256d969f2f60d7de749e253121e5296976af48da" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_wlan_platform" path="development/mmi-w1uos/wlan/platform" revision="d869ad3537f64f9a7526803aabe8a40f4e23bd22" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_wlan_qcacld3" path="development/mmi-w1uos/wlan/qcacld-3.0" revision="16a8775796c2d0696559806352f312587540cda7" upstream="refs/heads/sedona-6.1" />
@@ -18,17 +18,20 @@
   <project name="kernel_dataipa" path="development/mmi-w1uos/dataipa" revision="390ae384e3ac233249ede559c4884d50bb8176dd" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_datarmnet" path="development/mmi-w1uos/datarmnet" revision="e3b9ccad60d046c9debca0b70700040f5c7ba69e" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_datarmnet_ext" path="development/mmi-w1uos/datarmnet-ext" revision="4a221272676d675de5c36714129837b38d0973f7" upstream="refs/heads/sedona-6.1" />
-  <project name="motorola-kernel-modules" path="development/mmi-w1uos/motorola-kernel-modules" revision="714ac7d62adced0f37c5898cc1ba4296209ea49c" upstream="refs/heads/wip">
+  <project name="motorola-kernel-modules" path="development/mmi-w1uos/motorola-kernel-modules" revision="de21b3190a79f691f1c1e4033280401846ddb7f4" upstream="refs/heads/lineage-24.0-malmo-support">
     <linkfile src="legacy/fogos" dest="development/peripherals" />
   </project>
-  <project name="kernel_video_devicetree" path="development/mmi-w1uos/dt-video" revision="ebe0635d1324a5136974d3509cae0b49908ca5f0" upstream="refs/heads/sedona-6.1" />
+  <project name="kernel_video_devicetree" path="development/mmi-w1uos/dt-video" revision="f0aa3e28c81a88a1cfcbd4ee4e4fb36b2aaf03eb" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_bt_devicetree" path="development/mmi-w1uos/dt-bt" revision="c48379cdd4cca38841176a1557769af7c1d965df" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_wlan_devicetree" path="development/mmi-w1uos/dt-wlan" revision="6a0570ef0f605a25afec9e4afa14966a57ee9103" upstream="refs/heads/sedona-6.1" />
   <project name="kernel_data_devicetree" path="development/mmi-w1uos/dt-data" revision="36de38fd456189d717c878db59febc9e81e1bf1a" upstream="refs/heads/sedona-6.1" />
   <project name="android_bionic" path="tools/bionic" revision="ff3bb041547924ac1a7504e4b3bd3ea18169ca2f" upstream="refs/heads/lineage-24.0" remote="lineage" />
   <project name="android_system_libufdt" path="tools/libufdt" revision="70c20864187df19f3e7d358ca8436f77d61a3f39" upstream="refs/heads/lineage-24.0" remote="lineage" />
-  <project name="kernel_build" path="build" revision="30d739c09b91909904b999e0ac37f022ecdccc0e" upstream="refs/heads/wip">
+  <project name="kernel_build" path="build" revision="446a0010227eba1888941825ba3ca21015af34d2" upstream="refs/heads/lineage-24.0-malmo-support">
     <linkfile src="build.sh" dest="build.sh" />
   </project>
+  <remote name="motorola" fetch="https://github.com/MotorolaMobilityLLC/" />
+  <project name="vendor-qcom-opensource-audio-kernel" path="development/mmi-w1uos/audio" revision="09bfaffa38beb014aa60b7ff93c6b9fa829ec4d4" upstream="refs/tags/MMI-W1UOS36H.35-39-7" remote="motorola" />
+  <project name="kernel-nfc-devicetree" path="development/mmi-w1uos/dt-nfc" revision="27fe93e45667ce382a757f5e391c35c0a04b3af2" upstream="refs/tags/MMI-W1UOS36H.35-39-7" remote="motorola" />
   <remote name="lineage" fetch="https://github.com/LineageOS/" />
 </manifest>
